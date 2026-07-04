@@ -1,6 +1,6 @@
 # Side-Channel Analysis of AES using ChipWhisperer-Husky
 
-This repository contains the source code, Jupyter notebooks, firmware, and datasets developed for my Bachelor's thesis on side-channel analysis of AES-128 using the ChipWhisperer-Husky platform.
+This repository contains the source code and Jupyter notebooks developed for my Bachelor's thesis on side-channel analysis of AES-128 using the ChipWhisperer-Husky platform.
 
 The project investigates the effectiveness of Correlation Power Analysis (CPA) against both unmasked and masked AES implementations by analyzing power consumption traces collected from an ARM Cortex-M4 microcontroller.
 
@@ -8,7 +8,6 @@ The project investigates the effectiveness of Correlation Power Analysis (CPA) a
 
 The repository is organized into the following folders:
 
-- `data/` – captured datasets used throughout the experiments.
 - `notebooks/` – Jupyter notebooks for data acquisition, processing and analysis.
 - `src/` – Python helper used by the notebooks.
 
